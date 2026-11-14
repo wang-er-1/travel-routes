@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-09-11T17:09:44+08:00",
-  "count": 30,
+  "generated_at": "2026-11-14T10:54:49+08:00",
+  "count": 34,
   "routes": [
     {
       "source_id": "BV111Fze1EZw",
@@ -486,6 +486,35 @@
       "related_videos": []
     },
     {
+      "source_id": "BV1XGpF6CEwq",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:6cde386dc17d2a1540238c53513f62ffb89365b213acf7d68404588e90a1181e",
+      "blogger": "赖导AboutLai",
+      "series": null,
+      "title": "马祖列岛跳岛十天：南竿—北竿—大坵—东引—西莒—东莒",
+      "regions": [
+        "华东"
+      ],
+      "destinations": [
+        "马尾区",
+        "连江县"
+      ],
+      "location_terms": [
+        "中国",
+        "华东",
+        "福建省",
+        "福州市",
+        "马尾区",
+        "中国（台湾地区实际管辖）",
+        "连江县"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-11-14",
+      "json_path": "episodes/BV1XGpF6CEwq.json",
+      "page_path": "pages/BV1XGpF6CEwq.html",
+      "related_videos": []
+    },
+    {
       "source_id": "BV1Yu4y1L7rL",
       "source_type": "bilibili_video",
       "content_hash": "sha256:59dbba73996402ae5facb1b5d3c1ccec30dde747a9604a92e4b304ec69d2ddf7",
@@ -552,6 +581,35 @@
       "updated_at": "2026-08-19",
       "json_path": "episodes/BV1cD3bzwEVm.json",
       "page_path": "pages/BV1cD3bzwEVm.html",
+      "related_videos": []
+    },
+    {
+      "source_id": "BV1dtVn6DEM2",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:3c45ec1f767451779eea350b298f0740554593d62ba75c1c34799f5633b797d9",
+      "blogger": "赖导AboutLai",
+      "series": null,
+      "title": "大兴安岭的两类孤独：使鹿鄂温克驯鹿营地 + 森林瞭望塔看火人",
+      "regions": [
+        "东北"
+      ],
+      "destinations": [
+        "漠河市",
+        "北极村"
+      ],
+      "location_terms": [
+        "中国",
+        "东北",
+        "黑龙江省",
+        "大兴安岭地区",
+        "漠河市",
+        "北极镇",
+        "北极村"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-11-14",
+      "json_path": "episodes/BV1dtVn6DEM2.json",
+      "page_path": "pages/BV1dtVn6DEM2.html",
       "related_videos": []
     },
     {
@@ -734,6 +792,92 @@
       "updated_at": "2026-09-11",
       "json_path": "episodes/BV1n6fdBzEi3.json",
       "page_path": "pages/BV1n6fdBzEi3.html",
+      "related_videos": []
+    },
+    {
+      "source_id": "BV1pAxf6iE3C",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:1d573658a1cbb6a5404f3978d797780726f6366e1f6fe5393d1b76469debdf5e",
+      "blogger": "赖导AboutLai",
+      "series": null,
+      "title": "成昆公益慢火车 · 峨眉到攀枝花（5619/5633 两趟绿皮车 + 三线钢城）",
+      "regions": [
+        "西南"
+      ],
+      "destinations": [
+        "峨眉山市",
+        "金口河区",
+        "甘洛县",
+        "普雄镇",
+        "喜德县",
+        "仁和区",
+        "东区"
+      ],
+      "location_terms": [
+        "中国",
+        "西南",
+        "四川省",
+        "乐山市",
+        "峨眉山市",
+        "金口河区",
+        "凉山彝族自治州",
+        "甘洛县",
+        "越西县",
+        "普雄镇",
+        "喜德县",
+        "攀枝花市",
+        "仁和区",
+        "东区"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-11-14",
+      "json_path": "episodes/BV1pAxf6iE3C.json",
+      "page_path": "pages/BV1pAxf6iE3C.html",
+      "related_videos": []
+    },
+    {
+      "source_id": "BV1qU8L6SEfm",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:8c070cb309ffaa8061f7e8ec90b5e58842539ead7979a4a5873a1ab154b307c3",
+      "blogger": "赖导AboutLai",
+      "series": null,
+      "title": "自驾西藏最西：阿里南线到札达土林，再进底雅乡与楚鲁松杰巴卡村",
+      "regions": [
+        "西南"
+      ],
+      "destinations": [
+        "拉萨市",
+        "定日县",
+        "吉隆县",
+        "巴嘎乡",
+        "托林镇",
+        "底雅乡",
+        "巴卡村",
+        "狮泉河镇"
+      ],
+      "location_terms": [
+        "中国",
+        "西南",
+        "西藏自治区",
+        "拉萨市",
+        "日喀则市",
+        "定日县",
+        "吉隆县",
+        "阿里地区",
+        "普兰县",
+        "巴嘎乡",
+        "札达县",
+        "托林镇",
+        "底雅乡",
+        "楚鲁松杰乡",
+        "巴卡村",
+        "噶尔县",
+        "狮泉河镇"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-11-14",
+      "json_path": "episodes/BV1qU8L6SEfm.json",
+      "page_path": "pages/BV1qU8L6SEfm.html",
       "related_videos": []
     },
     {
