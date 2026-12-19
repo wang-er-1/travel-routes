@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-11-14T10:54:49+08:00",
-  "count": 34,
+  "generated_at": "2026-12-19T10:39:36+08:00",
+  "count": 35,
   "routes": [
     {
       "source_id": "BV111Fze1EZw",
@@ -792,6 +792,36 @@
       "updated_at": "2026-09-11",
       "json_path": "episodes/BV1n6fdBzEi3.json",
       "page_path": "pages/BV1n6fdBzEi3.html",
+      "related_videos": []
+    },
+    {
+      "source_id": "BV1okCXziEv2",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:ea308e100257a5a3d51a2f44568b8136497bea007cc231be288c545266656182",
+      "blogger": "赖导AboutLai",
+      "series": null,
+      "title": "锦州三日：海边、古塔、早市、烧烤，和十个锦州人",
+      "regions": [
+        "东北"
+      ],
+      "destinations": [
+        "古塔区",
+        "太和区",
+        "凌河区"
+      ],
+      "location_terms": [
+        "中国",
+        "东北",
+        "辽宁省",
+        "锦州市",
+        "古塔区",
+        "太和区",
+        "凌河区"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-12-19",
+      "json_path": "episodes/BV1okCXziEv2.json",
+      "page_path": "pages/BV1okCXziEv2.html",
       "related_videos": []
     },
     {
