@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-19T10:39:36+08:00",
-  "count": 35,
+  "generated_at": "2026-12-19T11:15:04+08:00",
+  "count": 38,
   "routes": [
     {
       "source_id": "BV111Fze1EZw",
@@ -204,6 +204,55 @@
       ]
     },
     {
+      "source_id": "BV1BTWd6EE9M",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:116c2402cc509a7f1b34e1907115702ac92488e65f026543c697a0bbf20b3273",
+      "blogger": "小V的奇幻旅程",
+      "series": null,
+      "title": "318之外的川西：成都→四姑娘山→丹巴→炉霍→色达，800 公里纯电自驾",
+      "regions": [
+        "西南"
+      ],
+      "destinations": [
+        "成都市",
+        "四姑娘山镇",
+        "墨尔多山镇",
+        "八美镇",
+        "鲜水镇",
+        "姑弄村",
+        "炉霍县",
+        "洛若镇",
+        "色柯镇"
+      ],
+      "location_terms": [
+        "中国",
+        "西南",
+        "四川省",
+        "成都市",
+        "阿坝藏族羌族自治州",
+        "小金县",
+        "四姑娘山镇",
+        "甘孜藏族自治州",
+        "丹巴县",
+        "墨尔多山镇",
+        "道孚县",
+        "八美镇",
+        "鲜水镇",
+        "康定市",
+        "塔公镇",
+        "姑弄村",
+        "炉霍县",
+        "色达县",
+        "洛若镇",
+        "色柯镇"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-12-19",
+      "json_path": "episodes/BV1BTWd6EE9M.json",
+      "page_path": "pages/BV1BTWd6EE9M.html",
+      "related_videos": []
+    },
+    {
       "source_id": "BV1F9U8BzE3F",
       "source_type": "bilibili_video",
       "content_hash": "sha256:cf152935ca58bba7a08ee4c54586f218c1c41951cd877d87f372aa9d715737b1",
@@ -358,6 +407,75 @@
           "part_number": 2
         }
       ]
+    },
+    {
+      "source_id": "BV1NRCqzVEUp",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:1a9c08b3fa5707054c3f1aba4450d8dcf7a2f46ca1d7b86c73daccf46ab33736",
+      "blogger": "小V的奇幻旅程",
+      "series": null,
+      "title": "G318川藏南线上篇：成都→理塘，等雪山、捡菌子、露营川西",
+      "regions": [
+        "西南"
+      ],
+      "destinations": [
+        "成都市",
+        "康定市",
+        "新都桥镇",
+        "姑弄村",
+        "提弄村",
+        "雅江县",
+        "理塘县"
+      ],
+      "location_terms": [
+        "中国",
+        "西南",
+        "四川省",
+        "成都市",
+        "甘孜藏族自治州",
+        "康定市",
+        "新都桥镇",
+        "塔公镇",
+        "姑弄村",
+        "甲根坝镇",
+        "提弄村",
+        "雅江县",
+        "理塘县"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-12-19",
+      "json_path": "episodes/BV1NRCqzVEUp.json",
+      "page_path": "pages/BV1NRCqzVEUp.html",
+      "related_videos": []
+    },
+    {
+      "source_id": "BV1PhxC6wEPf",
+      "source_type": "bilibili_video",
+      "content_hash": "sha256:ff48d9e25f8bc5a8588cf50b4cd4ce09ad9d455c999615390e800000de03f63c",
+      "blogger": "小V的奇幻旅程",
+      "series": null,
+      "title": "甘孜牧区家访纪实：陪 9 岁的拉姆看病，帮她回到课堂",
+      "regions": [
+        "西南"
+      ],
+      "destinations": [
+        "甘孜藏族自治州",
+        "康定市",
+        "成都市"
+      ],
+      "location_terms": [
+        "中国",
+        "西南",
+        "四川省",
+        "甘孜藏族自治州",
+        "康定市",
+        "成都市"
+      ],
+      "data_status": "draft",
+      "updated_at": "2026-12-19",
+      "json_path": "episodes/BV1PhxC6wEPf.json",
+      "page_path": "pages/BV1PhxC6wEPf.html",
+      "related_videos": []
     },
     {
       "source_id": "BV1QfLm6wESC",
